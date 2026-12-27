@@ -1,0 +1,11 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AirBridge</title><link rel="stylesheet" href="/style.css"><script defer src="/app.js"></script></head>
+<body><header><strong><i>⇅</i> AirBridge</strong><span id="badge">Local Wi-Fi</span></header>
+<main><small>LOCAL FILE TRANSFER</small><h1 id="title">Connect your devices</h1>
+<p id="notice" role="alert"></p>
+<section id="pair" hidden><div><h2>Pair your phone</h2><p>Connect to the same Wi-Fi and scan this code with your camera. Keep the code private.</p><p id="address"></p><button id="reset">New code</button></div><img id="qr" alt="Pairing QR code" hidden></section>
+<div id="workspace" hidden>
+<label id="drop"><b>↑</b><strong id="prompt"></strong>Drag files here or tap to browse<input type="file" id="picker" multiple hidden></label>
+<section><h2>Transfers</h2><div id="list"></div></section>
+<footer><span id="folder"></span><button id="end">Disconnect</button></footer></div></main></body></html>
